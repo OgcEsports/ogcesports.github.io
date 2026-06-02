@@ -1,0 +1,177 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Orbitron',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:white;
+}
+
+.hero{
+    min-height:100vh;
+    background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.8)),
+    url("https://images.unsplash.com/photo-1542751371-adc38448a05e");
+    background-size:cover;
+    background-position:center;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 8%;
+}
+
+.logo{
+    font-size:28px;
+    color:#00bfff;
+    font-weight:800;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00bfff;
+}
+
+.hero-content{
+    text-align:center;
+    margin-top:80px;
+    padding:20px;
+}
+
+.hero-logo{
+    width:220px;
+    border-radius:20px;
+    box-shadow:0 0 30px #00bfff;
+}
+
+.hero h1{
+    font-size:65px;
+    margin-top:20px;
+    color:#00bfff;
+}
+
+.tagline{
+    font-size:22px;
+    margin-top:15px;
+}
+
+.desc{
+    max-width:700px;
+    margin:20px auto;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    background:#00bfff;
+    color:white;
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:30px;
+    margin-top:15px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px #00bfff;
+}
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    color:#00bfff;
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+.about p,
+.vision p{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#101010;
+    padding:25px;
+    border:1px solid #00bfff;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #00bfff;
+}
+
+.card h3{
+    color:#00bfff;
+    margin-bottom:15px;
+}
+
+.contact-box{
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#000;
+    border-top:1px solid #00bfff;
+}
+
+footer p{
+    margin:10px;
+}
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero-logo{
+        width:180px;
+    }
+}
